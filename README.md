@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1631-path-with-minimum-effort](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1631-path-with-minimum-effort) |
 ## Array
 |  |
 | ------- |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1248-count-number-of-nice-subarrays) |
 | [1480-running-sum-of-1d-array](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1631-path-with-minimum-effort](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1631-path-with-minimum-effort) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1004-max-consecutive-ones-iii) |
+| [1631-path-with-minimum-effort](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
 |  |
 | ------- |
@@ -378,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1631-path-with-minimum-effort) |
 ## Linked List
 |  |
 | ------- |
@@ -427,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1631-path-with-minimum-effort) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -455,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1631-path-with-minimum-effort) |
 ## Backtracking
 |  |
 | ------- |
@@ -508,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
@@ -604,4 +611,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0881-boats-to-save-people) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
