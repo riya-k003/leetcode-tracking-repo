@@ -33,11 +33,7 @@ bool valid(int mid , vector<vector<int>>&nums){
         int s = 0;
         int e = INT_MAX;
         int result = INT_MAX;
-        for(int i =0 ; i<n ; i++){
-            for(int j =0 ; j<m ; j++){
-                e = max(heights[i][j] , e);
-            }
-        }
+        
 
         while(s<=e){
             int mid = s+(e-s)/2;
