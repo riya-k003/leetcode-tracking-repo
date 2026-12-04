@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0739-daily-temperatures) |
 | [0846-hand-of-straights](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0846-hand-of-straights) |
 | [0849-maximize-distance-to-closest-person](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0849-maximize-distance-to-closest-person) |
 | [0860-lemonade-change](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0860-lemonade-change) |
@@ -403,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0145-binary-tree-postorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0739-daily-temperatures) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -496,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0739-daily-temperatures) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
