@@ -1,47 +1,36 @@
 class Solution {
 public:
+    string minWindow(string s, string t) {
+    unordered_map<char , int>window_map , t_map;
+    for(auto& ch: t){
+        t_map[ch]++;
+    }
+    int n = s.size();
+    int lt =0;
+    int mini = s.size()+1;
+    int start_idx = 0;
+    int matched =0;
+    for(int rt =0 ; rt<n ; rt++){
+        char ch = s[rt];
+        window_map[ch]++;
+        if(t_map.count(ch) && window_map[ch] == t_map[ch]){
+            matched++;
+        }
+        while(matched == t_map.size()){
+           if(rt-lt+1 < mini){
+            mini = rt-lt+1;
+            start_idx = lt;
+           }
+            char left_ch = s[lt];
+            window_map[left_ch]--;
 
-bool check( unordered_map<int , int>&freqS , unordered_map<int , int>&freqT){
-    if(freqS.size() < freqT.size())return false;
-    for(auto& ch : freqT){
-        if(freqS.find(ch.first) == freqS.end())return false;
-        else{
-            if(freqS[ch.first] < ch.second)return false;
+            if(t_map.count(left_ch) && window_map[left_ch] < t_map[left_ch]){
+                matched--;
+            }
+            lt++;
         }
     }
-    return true;
-}
-    string minWindow(string s, string t) {
-        int n = s.size();
-        int m = t.size();
-        unordered_map<int , int>freqS;
-        unordered_map<int, int>freqT;
-        for(auto& ch : t){
-            freqT[ch]++;
-        }
-        int l =0 , r =0;
-        int start =0 , end =0;
-        int mini = INT_MAX;
-        while(r < n){
-            freqS[s[r]]++;
-            if(check(freqS,freqT)){
-                while(check(freqS , freqT)){
-                    int prev = mini;
-                    mini = min(mini , r-l+1);
-                    if(prev != mini){
-                        start =l;
-                        end = r;
-                    }
-                    freqS[s[l]]--;
-                    if(freqS[s[l]] == 0){
-                        freqS.erase(s[l]);
-                    }
-                    l++;
-                }
-            }
-                r++;
-        }
-        if(mini == INT_MAX)return "";
-        return s.substr(start , mini);
+    return (mini > s.size()) ? "" : s.substr(start_idx , mini);
+        
     }
 };
