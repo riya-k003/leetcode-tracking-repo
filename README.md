@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0523-continuous-subarray-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/1248-count-number-of-nice-subarrays) |
 ## Hash Table
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0347-top-k-frequent-elements) |
@@ -182,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0435-non-overlapping-intervals) |
@@ -248,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0268-missing-number) |
 | [0700-search-in-a-binary-search-tree](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
@@ -495,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/riya-k003/leetcode-tracking-repo/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
 | ------- |
